@@ -6,7 +6,7 @@
 APP_NAME := myapp
 PKG := ./...
 BUILD_DIR := bin
-MAIN_FILE := ./$(APP_NAME)/main.go
+MAIN_FILE := ./main.go
 GOFILES := $(shell find . -name '*.go' -not -path "./vendor/*")
 VERSION := $(shell git describe --tags --always --dirty)
 BUILD_TIME := $(shell date +%Y-%m-%dT%H:%M:%S%z)

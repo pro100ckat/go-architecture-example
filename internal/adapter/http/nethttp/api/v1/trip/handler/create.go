@@ -4,7 +4,6 @@ import (
 	"encoding/json"
 	"errors"
 	"io"
-	"log"
 	"net/http"
 
 	"privezu-seirvice/internal/usecase/trip"
@@ -78,8 +77,6 @@ func httRequestToRequest(r *http.Request) (*CreateRequest, error) {
 	if err != nil {
 		return nil, err
 	}
-
-	log.Println("request", request)
 
 	if !request.Valid() {
 		return nil, errors.New("invalid request")

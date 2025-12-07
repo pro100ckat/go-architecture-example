@@ -1,4 +1,4 @@
-package postgres
+package trip
 
 import (
 	"database/sql"
@@ -26,7 +26,7 @@ func (s *Trip) Save(trip *entity.Trip) error {
 	return nil
 }
 
-func (s *Trip) CreateTrip(trip *entity.Trip) error {
+func (s *Trip) Create(trip *entity.Trip) error {
 	return nil
 }
 

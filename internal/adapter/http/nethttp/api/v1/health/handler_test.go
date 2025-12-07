@@ -9,7 +9,7 @@ import (
 )
 
 func TestHeathHandler(t *testing.T) {
-	req := httptest.NewRequest("GET", "/", nil)
+	req := httptest.NewRequest("GET", "/health", nil)
 	w := httptest.NewRecorder()
 
 	InitHandleFunc().ServeHTTP(w, req)

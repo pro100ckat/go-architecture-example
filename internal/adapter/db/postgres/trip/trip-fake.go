@@ -1,4 +1,4 @@
-package fake
+package trip
 
 import (
 	"database/sql"

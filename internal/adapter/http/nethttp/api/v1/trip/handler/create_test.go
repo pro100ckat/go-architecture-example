@@ -8,7 +8,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"privezu-seirvice/internal/infrastructure/db/postgres/fake"
+	trip2 "privezu-seirvice/internal/adapter/db/postgres/trip"
 	"privezu-seirvice/internal/usecase/trip"
 )
 
@@ -22,7 +22,7 @@ func TestTrip_CreateTripHandler(t *testing.T) {
 
 	w := httptest.NewRecorder()
 
-	fakeTrip := fake.NewFakeTrip()
+	fakeTrip := trip2.NewFakeTrip()
 
 	useCase := trip.NewCreateUseCase(fakeTrip)
 	// fake use case

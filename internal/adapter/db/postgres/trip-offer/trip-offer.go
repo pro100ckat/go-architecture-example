@@ -1,4 +1,4 @@
-package postgres
+package trip_offer
 
 import (
 	"database/sql"

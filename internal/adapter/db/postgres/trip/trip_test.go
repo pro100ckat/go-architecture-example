@@ -1,4 +1,4 @@
-package postgres
+package trip
 
 import (
 	"testing"
@@ -16,7 +16,7 @@ func TestNewTrip(t *testing.T) {
 func TestTrip_CreateTrip(t *testing.T) {
 	dbSQL := NewTrip(nil)
 
-	err := dbSQL.CreateTrip(&entity.Trip{})
+	err := dbSQL.Create(&entity.Trip{})
 	if err != nil {
 		t.Error("err should be nil")
 		return
